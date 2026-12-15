@@ -1,4 +1,4 @@
-# MSc Research Project - Effect of temporal aggregation on clustering in cybersecurity
+# MSc Research Project - Unsupervised Machine Learning in cybersecurity
 
 MSc Statistics research project at Imperial College London, investigating how the time window used to aggregate authentication events affects the stability of user behaviour clustering.
 
