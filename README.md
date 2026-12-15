@@ -8,7 +8,7 @@ Clustering is widely used in cybersecurity for a range of objectives. An importa
 
 **Author:** Tarun Rajan · **Supervisor:** Professor Niall Adams · **Institution:** Imperial College London, Department of Mathematics
 
-**[Read the final report](thesis/TARUN_RAJAN_MSc_project.pdf)**
+**[Read the thesis](thesis/TARUN_RAJAN_MSc_project.pdf)**
 
 ## Key findings
 
