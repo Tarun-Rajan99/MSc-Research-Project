@@ -6,7 +6,7 @@ The analysis uses the [Los Alamos National Laboratory authentication dataset](ht
 
 **Author:** Tarun Rajan · **Supervisor:** Niall Adams · **Institution:** Imperial College London, Department of Mathematics
 
-**[Read the final report](04_thesis/TARUN_RAJAN_MSc_project.pdf)**
+**[Read the final report](thesis/TARUN_RAJAN_MSc_project.pdf)**
 
 ## Key findings
 
@@ -41,7 +41,7 @@ Individual feature-removal experiments and their comparison notebook are grouped
 
 ## Environment and data
 
-The notebooks record Python 3.12.3. Dependencies are listed in [requirements.txt](requirements.txt); the analysis uses Polars, NumPy, pandas, scikit-learn, SciPy, genieclust, joblib, Matplotlib and seaborn.
+The analysis uses Polars, NumPy, pandas, scikit-learn, SciPy, genieclust, joblib, Matplotlib and seaborn.
 
 Raw data are obtained separately from the dataset provider. The notebooks retain paths from the original research environment, and some downstream analyses require intermediate CSV outputs that are not included in this repository. This repository is a research record; it currently requires environment-specific preparation to rerun.
 
@@ -54,4 +54,4 @@ Comparisons are restricted to user-bin points present in both consecutive weeks,
 ## Repository structure
 
 - [`code/`](code/): analysis notebooks and feature ablation experiments.
-- [`04_thesis/`](04_thesis/): final MSc research report.
+- [`thesis/`](thesis/): final MSc research report.
