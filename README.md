@@ -1,10 +1,8 @@
 # MSc Research Project - Unsupervised Machine Learning in cybersecurity
 
-## Abstract
+MSc Statistics research project at Imperial College London, investigating how the time window used to aggregate authentication events affects the stability of user behaviour clustering.
 
-Clustering is widely used in cybersecurity for a range of objectives. An important modelling decision for feature engineering in clustering is the temporal aggregation level, which defines the time period over which user activity is aggregated when constructing feature vectors for clustering. This decision influences the behavioural information represented in the feature vectors, and consequently clustering performance. In addition, it determines the volume of data to process and associated computational costs. In this thesis, we investigate the effect of temporal aggregation on clustering, evaluated through clustering stability. Clustering stability is assessed by comparing clusterings across consecutive weeks using three clustering comparison indices. Using temporal aggregation levels ranging from 1 minute to 24 hours, we identify two distinct regimes of clustering stability. At fine temporal aggregation levels, from 1 minute to 1 hour, clustering stability is relatively low, before increasing sharply between 1 and 2 hours and remaining relatively high through to 24 hours. A feature ablation analysis, in which each of five engineered features is removed individually, indicates that features play distinct roles in shaping the clustering stability profile.
-
-**Dataset:** Authentication events from the [Los Alamos National Laboratory (LANL) cybersecurity dataset](https://csr.lanl.gov/data/cyber1/).
+The analysis uses the [Los Alamos National Laboratory authentication dataset](https://csr.lanl.gov/data/cyber1/) and compares clustering across temporal aggregation levels from one minute to one day. It examines both changes in the users present across weeks and changes in their cluster assignments.
 
 **Author:** Tarun Rajan · **Supervisor:** Professor Niall Adams · **Institution:** Imperial College London, Department of Mathematics
 
