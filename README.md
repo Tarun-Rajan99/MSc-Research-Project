@@ -55,4 +55,3 @@ Comparisons are restricted to user-bin points present in both consecutive weeks,
 
 - [`code/`](code/): analysis notebooks and feature ablation experiments.
 - [`04_thesis/`](04_thesis/): final MSc research report.
-- [`requirements.txt`](requirements.txt): Python dependencies.
