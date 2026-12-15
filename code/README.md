@@ -31,10 +31,3 @@ Each experiment removes one feature group while retaining the other groups:
 
 [Compare ablations](04_feature_ablation/compare_ablations.ipynb) brings the baseline and feature-removal results together.
 
-## Environment and execution
-
-The notebooks record Python 3.12.3. Dependencies are listed in the root [requirements.txt](../requirements.txt). Obtain the authentication data from the [LANL dataset provider](https://csr.lanl.gov/data/cyber1/).
-
-The notebooks preserve the original research code and saved outputs. Data paths and intermediate CSV paths still refer to the research environment, including earlier directory names. Some result-export cells are commented out, and the intermediate CSV files are not included. The folder numbering therefore describes the research flow rather than guaranteeing execution from a fresh checkout.
-
-For the methodology, findings and limitations, see the [final report](../04_thesis/TARUN_RAJAN_MSc_project.pdf).
