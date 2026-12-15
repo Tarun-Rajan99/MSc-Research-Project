@@ -20,13 +20,6 @@ The study analyses eight weeks of data comprising **326,819,512 authentication e
 
 These findings describe the dataset and clustering configuration studied. Choosing an aggregation level also depends on the cybersecurity objective and computational constraints; maximising stability alone does not determine the best operational choice.
 
-## Research approach
-
-- Construct user-level features within each time window: authentication event counts, distinct source and destination computers, failure rates and circular time-of-day features.
-- Evaluate candidate numbers of clusters using the Calinski-Harabasz index and use k-means for weekly clustering.
-- Compare adjacent weeks using the Jaccard index for user overlap and ARI, normalised variation of information and the Pair Sets Index for clustering stability.
-- Combine the clustering stability measures into a composite index and examine how the pattern changes when feature groups are removed.
-
 ## Code guide
 
 | Stage | Notebook | Purpose |
