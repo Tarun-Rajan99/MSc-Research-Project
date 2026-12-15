@@ -7,13 +7,9 @@ The notebooks are grouped by research stage. The numbering indicates the analysi
 - [Summary statistics](01_data_exploration/summary_statistics.ipynb): summarise authentication events and source users.
 - [Feature exploration](01_data_exploration/feature_exploration.ipynb): explore authentication counts, distinct computers, failure rates and time of day.
 
-**Input:** the LANL authentication data.
-
 ## 2. Cluster selection
 
 - [Choosing k](02_cluster_selection/choosing_k.ipynb): evaluate candidate cluster counts using the Calinski-Harabasz index across weeks and aggregation levels.
-
-**Input:** the authentication data. Subsequent clustering experiments use a fixed cluster count.
 
 ## 3. Stability analysis
 
@@ -22,8 +18,6 @@ The notebooks are grouped by research stage. The numbering indicates the analysi
 - [Variation of information](03_stability_analysis/variation_of_information.ipynb): compare weekly partitions using normalised VI.
 - [Pair Sets Index](03_stability_analysis/pair_sets_index.ipynb): compare weekly partitions using PSI.
 - [Composite stability](03_stability_analysis/composite_stability.ipynb): combine ARI, inverted normalised VI and PSI into a composite index.
-
-**Inputs:** the authentication data for the overlap and individual stability notebooks; intermediate ARI, VI and PSI CSV results for the composite notebook.
 
 ## 4. Feature ablation
 
@@ -36,8 +30,6 @@ Each experiment removes one feature group while retaining the other groups:
 - [Time of day](04_feature_ablation/drop_time_of_day.ipynb)
 
 [Compare ablations](04_feature_ablation/compare_ablations.ipynb) brings the baseline and feature-removal results together.
-
-**Inputs:** the authentication data for individual experiments, intermediate metric results where loaded by those notebooks, and baseline plus feature-removal composite CSV results for the comparison notebook.
 
 ## Environment and execution
 
