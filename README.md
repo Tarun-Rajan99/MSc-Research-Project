@@ -29,15 +29,15 @@ These findings describe the dataset and clustering configuration studied. Choosi
 
 | Stage | Notebook | Purpose |
 | --- | --- | --- |
-| Data overview | [Summary statistics](code/feature_construction/data_summary_stats.ipynb) | Summarise the authentication data |
-| Feature exploration | [Feature engineering](code/feature_construction/feature_engineering.ipynb) | Explore candidate behavioural features |
-| Cluster selection | [Choosing k](code/choosing_k/choosing_k.ipynb) | Compare candidate cluster counts across weeks and aggregation levels |
-| User overlap | [Jaccard index](code/jaccard/jaccard.ipynb) | Measure overlap in active users across adjacent weeks |
-| Clustering stability | [ARI](code/ARI/ARI.ipynb), [VI](code/VI/VI.ipynb), [PSI](code/PSI/PSI.ipynb) | Compare weekly partitions across aggregation levels |
-| Combined stability | [Composite stability](code/composite_stability/composite_stability.ipynb) | Combine the clustering stability measures |
-| Feature ablation | [Ablation analysis](code/ablation_analysis/ablation_analysis.ipynb) | Compare the baseline against feature-removal experiments |
+| Data overview | [Summary statistics](code/01_data_exploration/summary_statistics.ipynb) | Summarise the authentication data |
+| Feature exploration | [Feature engineering](code/01_data_exploration/feature_exploration.ipynb) | Explore candidate behavioural features |
+| Cluster selection | [Choosing k](code/02_cluster_selection/choosing_k.ipynb) | Compare candidate cluster counts across weeks and aggregation levels |
+| User overlap | [Jaccard index](code/03_stability_analysis/user_overlap.ipynb) | Measure overlap in active users across adjacent weeks |
+| Clustering stability | [ARI](code/03_stability_analysis/adjusted_rand_index.ipynb), [VI](code/03_stability_analysis/variation_of_information.ipynb), [PSI](code/03_stability_analysis/pair_sets_index.ipynb) | Compare weekly partitions across aggregation levels |
+| Combined stability | [Composite stability](code/03_stability_analysis/composite_stability.ipynb) | Combine the clustering stability measures |
+| Feature ablation | [Ablation analysis](code/04_feature_ablation/compare_ablations.ipynb) | Compare the baseline against feature-removal experiments |
 
-Individual feature-removal experiments are in subdirectories of [ablation_analysis](code/ablation_analysis).
+Individual feature-removal experiments and their comparison notebook are grouped in [feature ablation](code/04_feature_ablation). See the [code guide](code/README.md) for the research sequence and required inputs.
 
 ## Environment and data
 
