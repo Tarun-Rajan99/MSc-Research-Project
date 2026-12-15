@@ -40,12 +40,6 @@ The analysis uses Polars, NumPy, pandas, scikit-learn, SciPy, genieclust, joblib
 
 Raw data are obtained separately from the dataset provider. The notebooks retain paths from the original research environment, and some downstream analyses require intermediate CSV outputs that are not included in this repository. This repository is a research record; it currently requires environment-specific preparation to rerun.
 
-## Scope
-
-This study evaluates clustering stability as a component of cybersecurity research. Stability scores do not by themselves establish detection performance against malicious activity.
-
-Comparisons are restricted to user-bin points present in both consecutive weeks, so low overlap can affect interpretation. The analysis uses k-means with a fixed number of clusters and removes feature groups individually; other clustering methods, cluster counts and feature interactions remain avenues for further study.
-
 ## Repository structure
 
 - [`code/`](code/): analysis notebooks and feature ablation experiments.
