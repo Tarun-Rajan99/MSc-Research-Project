@@ -34,11 +34,9 @@ These findings describe the dataset and clustering configuration studied. Choosi
 
 Individual feature-removal experiments and their comparison notebook are grouped in [feature ablation](code/04_feature_ablation). See the [code guide](code/README.md) for the research sequence and required inputs.
 
-## Environment and data
+## Environment
 
 The analysis uses Polars, NumPy, pandas, scikit-learn, SciPy, genieclust, joblib, Matplotlib and seaborn.
-
-Raw data are obtained separately from the dataset provider. The notebooks retain paths from the original research environment, and some downstream analyses require intermediate CSV outputs that are not included in this repository. This repository is a research record; it currently requires environment-specific preparation to rerun.
 
 ## Repository structure
 
