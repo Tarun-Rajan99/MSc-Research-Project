@@ -29,15 +29,15 @@ These findings describe the dataset and clustering configuration studied. Choosi
 
 | Stage | Notebook | Purpose |
 | --- | --- | --- |
-| Data overview | [Summary statistics](03_code/feature_construction/data_summary_stats.ipynb) | Summarise the authentication data |
-| Feature exploration | [Feature engineering](03_code/feature_construction/feature_engineering.ipynb) | Explore candidate behavioural features |
-| Cluster selection | [Choosing k](03_code/choosing_k/choosing_k.ipynb) | Compare candidate cluster counts across weeks and aggregation levels |
-| User overlap | [Jaccard index](03_code/jaccard/jaccard.ipynb) | Measure overlap in active users across adjacent weeks |
-| Clustering stability | [ARI](03_code/ARI/ARI.ipynb), [VI](03_code/VI/VI.ipynb), [PSI](03_code/PSI/PSI.ipynb) | Compare weekly partitions across aggregation levels |
-| Combined stability | [Composite stability](03_code/composite_stability/composite_stability.ipynb) | Combine the clustering stability measures |
-| Feature ablation | [Ablation analysis](03_code/ablation_analysis/ablation_analysis.ipynb) | Compare the baseline against feature-removal experiments |
+| Data overview | [Summary statistics](code/feature_construction/data_summary_stats.ipynb) | Summarise the authentication data |
+| Feature exploration | [Feature engineering](code/feature_construction/feature_engineering.ipynb) | Explore candidate behavioural features |
+| Cluster selection | [Choosing k](code/choosing_k/choosing_k.ipynb) | Compare candidate cluster counts across weeks and aggregation levels |
+| User overlap | [Jaccard index](code/jaccard/jaccard.ipynb) | Measure overlap in active users across adjacent weeks |
+| Clustering stability | [ARI](code/ARI/ARI.ipynb), [VI](code/VI/VI.ipynb), [PSI](code/PSI/PSI.ipynb) | Compare weekly partitions across aggregation levels |
+| Combined stability | [Composite stability](code/composite_stability/composite_stability.ipynb) | Combine the clustering stability measures |
+| Feature ablation | [Ablation analysis](code/ablation_analysis/ablation_analysis.ipynb) | Compare the baseline against feature-removal experiments |
 
-Individual feature-removal experiments are in subdirectories of [ablation_analysis](03_code/ablation_analysis).
+Individual feature-removal experiments are in subdirectories of [ablation_analysis](code/ablation_analysis).
 
 ## Environment and data
 
@@ -53,6 +53,6 @@ Comparisons are restricted to user-bin points present in both consecutive weeks,
 
 ## Repository structure
 
-- [`03_code/`](03_code/): analysis notebooks and feature ablation experiments.
+- [`code/`](code/): analysis notebooks and feature ablation experiments.
 - [`04_thesis/`](04_thesis/): final MSc research report.
 - [`requirements.txt`](requirements.txt): Python dependencies.
