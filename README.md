@@ -4,7 +4,7 @@ MSc Statistics research project at Imperial College London, investigating how th
 
 The analysis uses the [Los Alamos National Laboratory authentication dataset](https://csr.lanl.gov/data/cyber1/) and compares clustering across temporal aggregation levels from one minute to one day. It examines both changes in the users present across weeks and changes in their cluster assignments.
 
-**Author:** Tarun Rajan · **Supervisor:** Niall Adams · **Institution:** Imperial College London, Department of Mathematics
+**Author:** Tarun Rajan · **Supervisor:** Professor Niall Adams · **Institution:** Imperial College London, Department of Mathematics
 
 **[Read the final report](thesis/TARUN_RAJAN_MSc_project.pdf)**
 
