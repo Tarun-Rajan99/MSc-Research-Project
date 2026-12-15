@@ -20,17 +20,16 @@ These findings describe the dataset and clustering configuration studied. Choosi
 
 ## Code guide
 
-| Stage | Notebook | Purpose |
-| --- | --- | --- |
-| Data overview | [Summary statistics](code/01_data_exploration/summary_statistics.ipynb) | Summarise the authentication data |
-| Feature exploration | [Feature engineering](code/01_data_exploration/feature_exploration.ipynb) | Explore candidate behavioural features |
-| Cluster selection | [Choosing k](code/02_cluster_selection/choosing_k.ipynb) | Compare candidate cluster counts across weeks and aggregation levels |
-| User overlap | [Jaccard index](code/03_stability_analysis/user_overlap.ipynb) | Measure overlap in active users across adjacent weeks |
-| Clustering stability | [ARI](code/03_stability_analysis/adjusted_rand_index.ipynb), [VI](code/03_stability_analysis/variation_of_information.ipynb), [PSI](code/03_stability_analysis/pair_sets_index.ipynb) | Compare weekly partitions across aggregation levels |
-| Combined stability | [Composite stability](code/03_stability_analysis/composite_stability.ipynb) | Combine the clustering stability measures |
-| Feature ablation | [Ablation analysis](code/04_feature_ablation/compare_ablations.ipynb) | Compare the baseline against feature-removal experiments |
+The notebooks follow four stages of the research:
 
-Individual feature-removal experiments and their comparison notebook are grouped in [feature ablation](code/04_feature_ablation). See the [code guide](code/README.md) for the research sequence and required inputs.
+| Stage | Folder | Contents |
+| --- | --- | --- |
+| 1. Data exploration | [01_data_exploration](code/01_data_exploration/) | Dataset summary statistics and exploration of behavioural features |
+| 2. Cluster selection | [02_cluster_selection](code/02_cluster_selection/) | Selection of the number of clusters using the Calinski-Harabasz index |
+| 3. Stability analysis | [03_stability_analysis](code/03_stability_analysis/) | User overlap, ARI, normalised VI, PSI and the composite stability index |
+| 4. Feature ablation | [04_feature_ablation](code/04_feature_ablation/) | Five feature-removal experiments and comparison against the baseline |
+
+See the [notebook guide](code/README.md) for a description of each notebook.
 
 ## Environment
 
